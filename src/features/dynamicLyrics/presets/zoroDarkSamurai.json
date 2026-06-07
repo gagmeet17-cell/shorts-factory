@@ -1,0 +1,14 @@
+{
+  "id": "zoroDarkSamurai",
+  "label": "Zoro Dark Samurai",
+  "description": "Dark cinematic cuts with green accent strikes.",
+  "fontFamily": "Arial, Helvetica, sans-serif",
+  "primaryColor": "#f8fafc",
+  "accentColor": "#16a34a",
+  "outlineColor": "#020617",
+  "shadowColor": "rgba(0,0,0,0.9)",
+  "glow": 0.68,
+  "motion": "punchy",
+  "displayMode": "impact_word_burst",
+  "safeZone": { "top": 0.12, "right": 0.08, "bottom": 0.18, "left": 0.08 }
+}

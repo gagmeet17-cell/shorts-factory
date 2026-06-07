@@ -1,0 +1,12 @@
+{
+  "videoId": "sample",
+  "mode": "timing",
+  "generatedAt": "2026-05-18T00:00:00.000Z",
+  "estimatedTiming": false,
+  "confidenceSummary": {
+    "average": 0.9,
+    "lowConfidenceWords": 0,
+    "totalWords": 8
+  },
+  "outputs": ["word_timing.json", "lyrics.srt", "lyrics.ass"]
+}

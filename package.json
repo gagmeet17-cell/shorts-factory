@@ -1,0 +1,88 @@
+{
+  "name": "shorts-factory",
+  "version": "0.1.0",
+  "private": true,
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "vitest run",
+    "check": "npm run lint && npm run build && npm run test",
+    "prepare:desktop": "node scripts/prepare-standalone.cjs",
+    "desktop:dev": "npm run build && npm run prepare:desktop && electron .",
+    "package:win": "npm run build && npm run prepare:desktop && electron-builder --win portable",
+    "setup:whisper": "python -m venv .venv && .venv\\Scripts\\python.exe -m pip install --upgrade pip openai-whisper && .venv\\Scripts\\python.exe -c \"import whisper; whisper.load_model('base', download_root='models/whisper'); print('Whisper base model is ready.')\"",
+    "dynamic-lyrics:enhance": "tsx scripts/dynamic-lyrics-enhance.ts",
+    "dynamic-lyrics:shorts": "tsx scripts/dynamic-lyrics-shorts.ts",
+    "dynamic-lyrics:timing": "tsx scripts/dynamic-lyrics-timing.ts",
+    "dynamic-lyrics:render": "tsx scripts/dynamic-lyrics-render.ts",
+    "subtitles": "tsx scripts/dynamic-lyrics-subtitles.ts",
+    "youtube:auth": "tsx scripts/youtube-auth.ts",
+    "youtube:report": "tsx scripts/youtube-report.ts"
+  },
+  "build": {
+    "appId": "local.shorts.factory",
+    "productName": "Shorts Factory",
+    "asar": true,
+    "files": [
+      "electron/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": ".next",
+        "to": ".next",
+        "filter": [
+          "standalone/**"
+        ]
+      },
+      {
+        "from": "node_modules/ffmpeg-static/ffmpeg.exe",
+        "to": "bin/ffmpeg.exe"
+      },
+      {
+        "from": "node_modules/ffprobe-static/bin/win32/x64/ffprobe.exe",
+        "to": "bin/ffprobe.exe"
+      }
+    ],
+    "win": {
+      "signAndEditExecutable": false,
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "portable": {
+      "artifactName": "Shorts-Factory-${version}.exe"
+    }
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.462",
+    "@remotion/media-utils": "4.0.462",
+    "@remotion/player": "4.0.462",
+    "@remotion/renderer": "4.0.462",
+    "ffmpeg-static": "^5.3.0",
+    "ffprobe-static": "^3.1.0",
+    "next": "16.2.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "remotion": "4.0.462"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "electron": "^42.3.0",
+    "electron-builder": "^26.8.1",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.6",
+    "tsx": "4.22.1",
+    "typescript": "^5",
+    "vitest": "4.1.6"
+  }
+}

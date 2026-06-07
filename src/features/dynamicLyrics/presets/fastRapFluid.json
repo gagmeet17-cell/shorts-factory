@@ -1,0 +1,14 @@
+{
+  "id": "fastRapFluid",
+  "label": "Fast Rap Fluid",
+  "description": "Packetized lanes for dense word timing and moving highlights.",
+  "fontFamily": "Arial, Helvetica, sans-serif",
+  "primaryColor": "#f9fafb",
+  "accentColor": "#22c55e",
+  "outlineColor": "#052e16",
+  "shadowColor": "rgba(0,0,0,0.8)",
+  "glow": 0.62,
+  "motion": "fluid",
+  "displayMode": "fast_rap_packets",
+  "safeZone": { "top": 0.14, "right": 0.07, "bottom": 0.2, "left": 0.07 }
+}

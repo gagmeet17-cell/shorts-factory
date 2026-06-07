@@ -1,0 +1,14 @@
+{
+  "id": "animeImpact",
+  "label": "Anime Impact",
+  "description": "Punchy contrast, glow, and impact word bursts.",
+  "fontFamily": "Arial, Helvetica, sans-serif",
+  "primaryColor": "#ffffff",
+  "accentColor": "#fb7185",
+  "outlineColor": "#111827",
+  "shadowColor": "rgba(0,0,0,0.85)",
+  "glow": 0.78,
+  "motion": "punchy",
+  "displayMode": "impact_word_burst",
+  "safeZone": { "top": 0.1, "right": 0.08, "bottom": 0.18, "left": 0.08 }
+}

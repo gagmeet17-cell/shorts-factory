@@ -1,0 +1,14 @@
+{
+  "id": "sanjiJazzNoir",
+  "label": "Sanji Jazz Noir",
+  "description": "Warm noir styling with smooth lyric motion.",
+  "fontFamily": "Arial, Helvetica, sans-serif",
+  "primaryColor": "#fff7ed",
+  "accentColor": "#f59e0b",
+  "outlineColor": "#1c1917",
+  "shadowColor": "rgba(0,0,0,0.82)",
+  "glow": 0.58,
+  "motion": "smooth",
+  "displayMode": "two_line_karaoke",
+  "safeZone": { "top": 0.12, "right": 0.08, "bottom": 0.18, "left": 0.08 }
+}

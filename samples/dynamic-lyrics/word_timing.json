@@ -1,0 +1,82 @@
+[
+  {
+    "id": "w-0",
+    "word": "Hold",
+    "start": 0.2,
+    "end": 0.72,
+    "confidence": 0.96,
+    "originalIndex": 0,
+    "lineIndex": 0,
+    "sectionIndex": 0
+  },
+  {
+    "id": "w-1",
+    "word": "on",
+    "start": 0.74,
+    "end": 1.02,
+    "confidence": 0.94,
+    "originalIndex": 1,
+    "lineIndex": 0,
+    "sectionIndex": 0
+  },
+  {
+    "id": "w-2",
+    "word": "to",
+    "start": 1.04,
+    "end": 1.2,
+    "confidence": 0.92,
+    "originalIndex": 2,
+    "lineIndex": 0,
+    "sectionIndex": 0
+  },
+  {
+    "id": "w-3",
+    "word": "the",
+    "start": 1.22,
+    "end": 1.36,
+    "confidence": 0.92,
+    "originalIndex": 3,
+    "lineIndex": 0,
+    "sectionIndex": 0
+  },
+  {
+    "id": "w-4",
+    "word": "light",
+    "start": 1.38,
+    "end": 2.2,
+    "confidence": 0.95,
+    "originalIndex": 4,
+    "lineIndex": 0,
+    "sectionIndex": 0
+  },
+  {
+    "id": "w-5",
+    "word": "I",
+    "start": 4.0,
+    "end": 4.1,
+    "confidence": 0.83,
+    "originalIndex": 5,
+    "lineIndex": 1,
+    "sectionIndex": 1
+  },
+  {
+    "id": "w-6",
+    "word": "move",
+    "start": 4.11,
+    "end": 4.24,
+    "confidence": 0.86,
+    "originalIndex": 6,
+    "lineIndex": 1,
+    "sectionIndex": 1
+  },
+  {
+    "id": "w-7",
+    "word": "quick",
+    "start": 4.25,
+    "end": 4.36,
+    "confidence": 0.85,
+    "originalIndex": 7,
+    "lineIndex": 1,
+    "sectionIndex": 1
+  }
+]

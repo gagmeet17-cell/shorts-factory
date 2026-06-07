@@ -1,0 +1,14 @@
+{
+  "id": "chorusGlow",
+  "label": "Chorus Glow",
+  "description": "Large hook typography with iconic repeated chorus glow.",
+  "fontFamily": "Arial, Helvetica, sans-serif",
+  "primaryColor": "#ffffff",
+  "accentColor": "#facc15",
+  "outlineColor": "#1c1917",
+  "shadowColor": "rgba(0,0,0,0.78)",
+  "glow": 0.9,
+  "motion": "punchy",
+  "displayMode": "impact_word_burst",
+  "safeZone": { "top": 0.12, "right": 0.08, "bottom": 0.18, "left": 0.08 }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "cinematicClean",
+  "label": "Cinematic Clean",
+  "description": "Readable premium lyric captions with restrained motion.",
+  "fontFamily": "Arial, Helvetica, sans-serif",
+  "primaryColor": "#f8fafc",
+  "accentColor": "#38bdf8",
+  "outlineColor": "#020617",
+  "shadowColor": "rgba(2,6,23,0.82)",
+  "glow": 0.35,
+  "motion": "smooth",
+  "displayMode": "two_line_karaoke",
+  "safeZone": { "top": 0.12, "right": 0.08, "bottom": 0.18, "left": 0.08 }
+}

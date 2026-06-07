@@ -1,0 +1,14 @@
+{
+  "id": "emotionalSoft",
+  "label": "Emotional Soft",
+  "description": "Minimal motion for slower held vocal moments.",
+  "fontFamily": "Arial, Helvetica, sans-serif",
+  "primaryColor": "#fff7ed",
+  "accentColor": "#f97316",
+  "outlineColor": "#1f2937",
+  "shadowColor": "rgba(0,0,0,0.72)",
+  "glow": 0.42,
+  "motion": "minimal",
+  "displayMode": "minimal_emotional",
+  "safeZone": { "top": 0.13, "right": 0.09, "bottom": 0.2, "left": 0.09 }
+}

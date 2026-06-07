@@ -1,0 +1,13 @@
+{
+  "id": "auto",
+  "label": "Auto Style",
+  "description": "Lets the Lyric Intelligence Engine choose per section.",
+  "fontFamily": "Arial, Helvetica, sans-serif",
+  "primaryColor": "#ffffff",
+  "accentColor": "#7dd3fc",
+  "outlineColor": "#0b0f14",
+  "shadowColor": "rgba(0,0,0,0.75)",
+  "glow": 0.55,
+  "motion": "smooth",
+  "safeZone": { "top": 0.12, "right": 0.08, "bottom": 0.18, "left": 0.08 }
+}

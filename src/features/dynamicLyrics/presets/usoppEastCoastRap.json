@@ -1,0 +1,14 @@
+{
+  "id": "usoppEastCoastRap",
+  "label": "Usopp East Coast Rap",
+  "description": "Dense readable rap lanes with bold gold highlights.",
+  "fontFamily": "Arial, Helvetica, sans-serif",
+  "primaryColor": "#fefce8",
+  "accentColor": "#eab308",
+  "outlineColor": "#18181b",
+  "shadowColor": "rgba(0,0,0,0.84)",
+  "glow": 0.7,
+  "motion": "fluid",
+  "displayMode": "fast_rap_packets",
+  "safeZone": { "top": 0.14, "right": 0.07, "bottom": 0.2, "left": 0.07 }
+}

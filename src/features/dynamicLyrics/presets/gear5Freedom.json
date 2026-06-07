@@ -1,0 +1,14 @@
+{
+  "id": "gear5Freedom",
+  "label": "Gear 5 Freedom",
+  "description": "Elastic bright motion for playful high-energy sections.",
+  "fontFamily": "Arial, Helvetica, sans-serif",
+  "primaryColor": "#ffffff",
+  "accentColor": "#a3e635",
+  "outlineColor": "#18181b",
+  "shadowColor": "rgba(0,0,0,0.78)",
+  "glow": 0.82,
+  "motion": "fluid",
+  "displayMode": "horizontal_flow_scroll",
+  "safeZone": { "top": 0.12, "right": 0.08, "bottom": 0.18, "left": 0.08 }
+}
